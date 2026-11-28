@@ -35,12 +35,11 @@ Saya tertarik pada pengolahan dan analisis data, serta bagaimana data dapat digu
 ## 📈 Statistik GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAMEKAMU&show_icons=true&theme=tokyonight" height="165" alt="Statistik">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAMEKAMU&layout=compact&theme=tokyonight" height="165" alt="Bahasa">
+  <img src="https://github-readme-stats.vercel.app/api?username=seamm1&show_icons=true&theme=tokyonight" height="165" alt="Statistik">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seamm1&layout=compact&theme=tokyonight" height="165" alt="Bahasa">
 </p>
 
 ## 📫 Kontak
 
-- 📧 emailkamu@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/usernamekamu)
-- 🐙 [GitHub](https://github.com/USERNAMEKAMU)
+- 📧 Samuelrupup@gmail.com
+- 🐙 [GitHub](https://github.com/seamm1)
