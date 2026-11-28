@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="profile-card.svg" alt="Kartu profil Samuel Christopher Wanca" width="100%">
+  <img src="banner.svg" alt="Kartu profil Samuel Christopher Wanca" width="100%">
 </p>
 
-<h1 align="center">Hai, saya Samuel 👋</h1>
+<h1 align="center">Hai, saya Seam 👋</h1>
 
 <p align="center">
-  <i>Mahasiswa Sains Data @ Institut Teknologi Sains Bandung (ITSB)</i><br>
+  <i>Mahasiswa Sains Data Institut Teknologi Sains Bandung (ITSB)</i><br>
   <b>Dari data, menjadi keputusan.</b>
 </p>
 
