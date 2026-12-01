@@ -2,10 +2,6 @@
   <img src="wistoria.gif" alt="Banner" width="600">
 </p>
 
-<p align="center">
-  <img src="banner.svg" alt="Kartu profil Samuel Christopher Wanca" width="100%">
-</p>
-
 <h1 align="center">Hai, saya Seam 👋</h1>
 
 <p align="center">
